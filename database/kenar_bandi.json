@@ -1,0 +1,5 @@
+[
+  { "id": 1, "ad": "Standart", "birim_fiyat_tl_m": 5.7, "fire_orani": 0.05 },
+  { "id": 2, "ad": "Kalın Bant", "birim_fiyat_tl_m": 8.5, "fire_orani": 0.06 }
+]
+

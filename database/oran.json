@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "ad": "Varsayılan",
+    "iscilik_orani": 0.2,
+    "kar_orani": 0.3
+  },
+  {
+    "id": 2,
+    "ad": "Düşük kâr",
+    "iscilik_orani": 0.15,
+    "kar_orani": 0.15
+  }
+]

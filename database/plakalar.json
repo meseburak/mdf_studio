@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "kalinlik_mm": 18,
+    "en_mm": 2800,
+    "boy_mm": 2100,
+    "fiyat_tl": 1885
+  },
+  {
+    "id": 2,
+    "kalinlik_mm": 18,
+    "en_mm": 3600,
+    "boy_mm": 1830,
+    "fiyat_tl": 2100
+  },
+  {
+    "id": 3,
+    "kalinlik_mm": 8,
+    "en_mm": 2800,
+    "boy_mm": 2100,
+    "fiyat_tl": 1150
+  },
+  {
+    "id": 4,
+    "kalinlik_mm": 18,
+    "en_mm": 2800,
+    "boy_mm": 2100,
+    "fiyat_tl": 1885.0
+  },
+  {
+    "id": 5,
+    "kalinlik_mm": 18,
+    "en_mm": 2800,
+    "boy_mm": 2100,
+    "fiyat_tl": 1885.0
+  }
+]

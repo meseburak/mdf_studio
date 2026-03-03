@@ -1,0 +1,50 @@
+[
+  {
+    "id": 2,
+    "tarih": "2026-01-09 20:23",
+    "plaka_id": 6,
+    "band_id": 2,
+    "oran_id": 2,
+    "parca_en_mm": 1600,
+    "parca_boy_mm": 800,
+    "uzun_adet": 1,
+    "kisa_adet": 1,
+    "mdf_maliyet": 2113888.95,
+    "bant_maliyet": 21.62,
+    "iscilik": 317086.59,
+    "kar": 364649.57,
+    "toplam_satis": 2795646.73
+  },
+  {
+    "id": 3,
+    "tarih": "2026-01-09 20:48",
+    "plaka_id": 1,
+    "band_id": 1,
+    "oran_id": 1,
+    "parca_en_mm": 1600,
+    "parca_boy_mm": 800,
+    "uzun_adet": 2,
+    "kisa_adet": 1,
+    "mdf_maliyet": 410.34,
+    "bant_maliyet": 19.15,
+    "iscilik": 85.9,
+    "kar": 154.62,
+    "toplam_satis": 670.01
+  },
+  {
+    "id": 3,
+    "tarih": "2026-01-09 20:48",
+    "plaka_id": 1,
+    "band_id": 1,
+    "oran_id": 1,
+    "parca_en_mm": 1600,
+    "parca_boy_mm": 800,
+    "uzun_adet": 2,
+    "kisa_adet": 1,
+    "mdf_maliyet": 410.34,
+    "bant_maliyet": 19.15,
+    "iscilik": 85.9,
+    "kar": 154.62,
+    "toplam_satis": 670.01
+  }
+]
